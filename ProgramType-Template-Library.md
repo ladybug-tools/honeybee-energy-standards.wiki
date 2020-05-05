@@ -40,8 +40,13 @@ SmallDataCenterLowITE  = "SmallDataCenterLowITE"
 The Room Programs that are available vary widely and they have to be looked up in these JSONs:
 
 ["2013"](https://github.com/ladybug-tools/honeybee-energy-standards/tree/master/honeybee_energy_standards/data/programtypes_registry/2013_registry.json)
+
 ["2010"](https://github.com/ladybug-tools/honeybee-energy-standards/tree/master/honeybee_energy_standards/data/programtypes_registry/2010_registry.json)
+
 ["2007"](https://github.com/ladybug-tools/honeybee-energy-standards/tree/master/honeybee_energy_standards/data/programtypes_registry/2007_registry.json)
+
 ["2004"](https://github.com/ladybug-tools/honeybee-energy-standards/tree/master/honeybee_energy_standards/data/programtypes_registry/2004_registry.json)
+
 ["1980_2004"](https://github.com/ladybug-tools/honeybee-energy-standards/tree/master/honeybee_energy_standards/data/programtypes_registry/1980_2004_registry.json)
+
 ["pre_1980"](https://github.com/ladybug-tools/honeybee-energy-standards/tree/master/honeybee_energy_standards/data/programtypes_registry/pre_1980_registry.json)
